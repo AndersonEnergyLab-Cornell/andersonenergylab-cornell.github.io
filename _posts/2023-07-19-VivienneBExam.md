@@ -2,7 +2,7 @@
 title: "Congratulations to Vivienne Liu on successful defense of her PhD!"
 author: Lindsay Anderson
 tags: news
-category: jobs
+category: awards
 layout: post
 ---
 
