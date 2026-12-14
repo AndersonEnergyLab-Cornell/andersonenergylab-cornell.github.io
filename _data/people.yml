@@ -106,7 +106,7 @@
   last_name: Ogbonna # your last name
   title: # Mr., Mrs., Ms., Dr., etc
   anchor: gco27  # allows you to link to a specific person
-  position: Ph.D. Student # your role within the group
+  position: Ph.D. 2026! # your role within the group
   photo: gerald.png # your photo in /assets/img/members/
   website:  # URL for your personal website
   cv:  # URL for your CV -- optional, but recommended
@@ -116,7 +116,7 @@
   orcid:  # your orcid id
   researchgate:  # your researchgate profile name
   pronouns: he/him/his # your preferred pronouns
-  bio: Gerald is a Ph.D. student in Systems Engineering. He has a Bachelor’s degree in Electrical and Electronics Engineering from the Federal University of Technology, Owerri. His research interest is in the area of distributed control and optimization of power systems with a significant share of renewable generation. Outside of research, Gerald enjoys playing soccer and cycling.
+  bio: Gerald earned his Ph.D. in Systems Engineering in December 2026 with a dissertation on "Optimization and Control Problems in Coupled Oscillatory Networks with Applications to Electric Power Systems". He has a Bachelor’s degree in Electrical and Electronics Engineering from the Federal University of Technology, Owerri. His research interest is in the area of distributed control and optimization of power systems with a significant share of renewable generation. Outside of research, Gerald enjoys playing soccer and cycling.
   status: current
 
 - first_name: Shikhar # your first name
